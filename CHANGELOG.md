@@ -9,7 +9,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 ## [1.2.0] - 2026-12-04
 
 ### Changed
-- Forwarded the `VITE_GA_MEASUREMENT_ID` GitHub Actions repository variable to Azure Static Web Apps builds and documented the production configuration.
+- Forwarded the `VITE_GA_MEASUREMENT_ID` GitHub Actions repository secret to Azure Static Web Apps builds and documented the production configuration.
 - Updated React and React DOM to 19.3.1, Vite to 8.4.1, and `@vitejs/plugin-react` to 6.3.1.
 
 ## [1.1.0] - 2026-10-27

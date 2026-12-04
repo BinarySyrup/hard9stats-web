@@ -24,3 +24,12 @@
 - Do not start the app, run app code, build, or test unless the user explicitly asks.
 - Do not commit changes unless the user explicitly asks.
 - Update `README.md` when the documented stack, setup, or project structure changes.
+
+<!--
+Codex Agent:        OpenAI Codex
+Model:              GPT-6-Luna (reasoning high)
+Model provider:     azure
+Thread name:        Feature v1.2
+GitHub Branch:      feature/v1.2
+codex resume 01a24273-8148-7e60-a6a5-ec66f8b109d6
+-->

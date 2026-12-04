@@ -34,7 +34,7 @@ Copy `.env.example` to `.env.local` and replace the example value with your Goog
 | --- | --- | --- | --- |
 | `VITE_GA_MEASUREMENT_ID` | Google Analytics 4 web stream measurement ID | No | `G-XXXXXXXXXX` |
 
-Vite reads this variable when starting the dev server or building the app. For the Azure Static Web Apps GitHub Actions deployment, define `VITE_GA_MEASUREMENT_ID` as a repository Actions variable; the workflow passes it to the build. If it is unset, analytics is disabled. Variables prefixed with `VITE_` are included in client-side code, so do not use this prefix for secrets.
+Vite reads this variable when starting the dev server or building the app. For the Azure Static Web Apps GitHub Actions deployment, add `VITE_GA_MEASUREMENT_ID` as a repository Actions secret; the workflow passes it to the build. If it is unset, analytics is disabled. Vite includes this value in the client-side bundle, so it will be visible to site visitors even when stored as a GitHub Actions secret.
 
 ## Build
 
